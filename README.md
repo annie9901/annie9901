@@ -82,6 +82,6 @@ Weather Prediction using Deep Learning
 
 ## 💬 Recruiter Message
 
-"Open to internships, research opportunities, and software engineering roles."
+Open to internships, research opportunities, and software engineering roles.
 
 ⭐ If my work interests you, let's connect.
